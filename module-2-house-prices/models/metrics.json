@@ -1,0 +1,43 @@
+{
+  "elasticnet": {
+    "rmse_log": 0.1237,
+    "mae_log": 0.0819,
+    "r2": 0.9092,
+    "rmse_usd": 19807.08,
+    "mae_usd": 13967.95,
+    "train_time_sec": 0.0135
+  },
+  "lasso": {
+    "rmse_log": 0.1248,
+    "mae_log": 0.0826,
+    "r2": 0.9076,
+    "rmse_usd": 19855.6,
+    "mae_usd": 14076.67,
+    "train_time_sec": 0.0132
+  },
+  "ridge": {
+    "rmse_log": 0.1311,
+    "mae_log": 0.0885,
+    "r2": 0.8981,
+    "rmse_usd": 21811.78,
+    "mae_usd": 15154.91,
+    "train_time_sec": 0.0031
+  },
+  "linear_regression": {
+    "rmse_log": 0.1322,
+    "mae_log": 0.0913,
+    "r2": 0.8964,
+    "rmse_usd": 22343.97,
+    "mae_usd": 15611.89,
+    "train_time_sec": 0.0105
+  },
+  "best_model": "ElasticNet",
+  "hyperparameters": {
+    "ridge_alpha": 30.0,
+    "lasso_alpha": 0.005,
+    "lasso_features_selected": 68,
+    "lasso_features_dropped": 177,
+    "elasticnet_alpha": 0.005,
+    "elasticnet_l1_ratio": 0.8
+  }
+}
